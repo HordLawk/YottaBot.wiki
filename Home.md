@@ -1,1 +1,5 @@
-Welcome to the YottaBot wiki!
+* ### [Glossary](https://github.com/HordLawk/YottaBot/wiki/Glossary)
+* ### [Information](https://github.com/HordLawk/YottaBot/wiki/Information)
+* ### [Administration](https://github.com/HordLawk/YottaBot/wiki/Administration)
+* ### [Moderation](https://github.com/HordLawk/YottaBot/wiki/Moderation)
+* ### [Utility](https://github.com/HordLawk/YottaBot/wiki/Utility)
