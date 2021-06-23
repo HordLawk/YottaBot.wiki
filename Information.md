@@ -14,7 +14,7 @@ Gives you a hyperlink to invite the bot to your server
 
 Pong!
 
-"Connection" is the latency between Discord's API and the bot's network
+"Connection" is the average latency between Discord's API and the bot's network
 
 "Response" is the difference between the time the user sent the command and the time the bot responded
 
