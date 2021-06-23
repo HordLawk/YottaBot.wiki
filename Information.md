@@ -1,0 +1,23 @@
+`help [(command)]`
+
+Lists all commands or explains the usage of an individual command
+
+***
+
+`invite`
+
+Gives you a hyperlink to invite the bot to your server
+
+***
+
+`ping`
+
+Pong!
+
+***
+
+`premium`
+
+If in a server and the current server is not premium and the user has premium keys remaining, asks if the user wants to activate premium features for this server
+
+Otherwise explains how to become premium
