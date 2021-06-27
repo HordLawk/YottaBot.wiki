@@ -180,7 +180,7 @@ Lists the commands with overwritten permissions for a role
 
 ***
 
-`rolemenu create (channel) <(role mention)/(role ID)/"(role name)"> (emoji) [(list of alternating roles and emojis following that same format)] [toggle]`
+`rolemenu create (channel) <(role mention)/(role ID)/"(role name)"> (emoji) [(list of alternating roles and emojis)] [toggle]`
 
 Creates a rolemenu message where users can react to be given selfroles
 
@@ -190,7 +190,7 @@ The `toggle` argument means users will only be given 1 of the selected roles in 
 
 ***
 
-`rolemenu edit (menu ID) <(role mention)/(role ID)/"(role name)"> (emoji) [(list of alternating roles and emojis following that same format)] [toggle]`
+`rolemenu edit (menu ID) <(role mention)/(role ID)/"(role name)"> (emoji) [(list of alternating roles and emojis)] [toggle]`
 
 Edits a previously created rolemenu without having to delete the message and creating a new one again, but every aspect of the new menu has to be given, even the ones that were already in the old menu, so if you had created a menu using the `toggle` argument and forgot to specify it when editing the menu, it will stop being a togglable menu
 
