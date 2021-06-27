@@ -1,0 +1,41 @@
+`ban (user) [(reason)]`
+
+Bans an user from a server even if the user is not a member in the current server
+
+The reason can have up to 500 characters
+
+You can attach media to this command to have it be logged with the case
+
+***
+
+`mute (member) (duration) [(reason)]`
+
+Gives the mute role to a member for a limited time
+
+The correct duration format is `(days)d(hours)h(minutes)m`
+
+***
+
+`reason (case ID) (new reason)`
+
+Edits the reason for a specified case
+
+The case ID can be found at the footer of every case log
+
+***
+
+`unban (user) [(reason)]`
+
+Unbans an user from a server
+
+***
+
+`unmute (user) [(reason)]`
+
+Removes the mute role from a member, if the user is not in the server, they won't automatically get muted when joining it again
+
+***
+
+`warn (user) [(reason)]`
+
+Send a DM to a member if they have open DMs and logs the warning
