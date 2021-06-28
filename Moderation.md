@@ -8,6 +8,14 @@ You can attach media to this command to have it be logged with the case
 
 ***
 
+`check (user) <all/warn/mute/kick/ban> [(time filter)]`
+
+Lists cases of all or a specific type where a specified user was targeted
+
+You can filter this by choosing up to how much time ago you want cases to be listed, the format is `(days)d(hours)h(minutes)m(seconds)s`
+
+***
+
 `mute (member) (duration) [(reason)]`
 
 Gives the mute role to a member for a limited time
