@@ -1,4 +1,4 @@
-Mentioning the bot you tell you the current prefix for it in your server
+Mentioning the bot will tell you the current prefix for it in your server
 
 The default prefix is `y!`
 
