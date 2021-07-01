@@ -16,6 +16,18 @@ You can filter this by choosing up to how much time ago you want cases to be lis
 
 ***
 
+`kick (user) [(reason)]`
+
+Kicks a member from a server
+
+***
+
+`massban (user) [(list of users)] [(reason)]`
+
+Bans many users at the same time
+
+***
+
 `mute (member) (duration) [(reason)]`
 
 Gives the mute role to a member for a limited time
