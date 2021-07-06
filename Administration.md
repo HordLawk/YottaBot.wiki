@@ -154,6 +154,12 @@ Changes how the bot should alert users when they achieve a new level role, `defa
 
 ***
 
+`msgxp recommend (role amount) (max xp)`
+
+Recommends you how much xp to set for each levelrole given a desired amount of roles and an approximate xp cap for the highest level
+
+***
+
 `msgxp view`
 
 Shows whether gaining xp is enabled in a server, if the level roles are being stacked, where the role achievements are being notified, all current level roles and their required xp amount, and all ignored roles and channels
