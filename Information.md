@@ -4,6 +4,12 @@ Lists all commands or explains the usage of an individual command
 
 ***
 
+`info`
+
+Shows detailed information on the bot
+
+***
+
 `invite`
 
 Gives you a hyperlink to invite the bot to your server
