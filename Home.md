@@ -3,4 +3,5 @@
 * ### [Administration](https://github.com/HordLawk/YottaBot/wiki/Administration)
 * ### [Moderation](https://github.com/HordLawk/YottaBot/wiki/Moderation)
 * ### [Levelling](https://github.com/HordLawk/YottaBot/wiki/Levelling)
+* ### [Miscellaneous](https://github.com/HordLawk/YottaBot/wiki/Miscellaneous)
 * ### [Premium](https://github.com/HordLawk/YottaBot/wiki/Premium)
