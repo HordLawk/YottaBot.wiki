@@ -80,7 +80,7 @@ Disables xp earning in voice channels
 
 ***
 
-`voicexp ignore <add/remove> (channel)
+`voicexp ignore <add/remove> (channel)`
 
 Members will not be able to earn xp by time in voice channels when connected to one of the voice channels selected by this command
 
