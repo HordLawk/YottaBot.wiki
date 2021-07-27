@@ -92,6 +92,12 @@ Shows details about the current xp earning in voice channels system
 
 ***
 
+`xp [(user)]`
+
+Shows an user's xp and level progress in the current server
+
+***
+
 `xp rank`
 
 Lists the top xp users for a server
