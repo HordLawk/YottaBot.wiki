@@ -1,21 +1,3 @@
-`xp [(user)]`
-
-Shows an user's xp progress to the next level role and their current level role
-
-***
-
-`xp rank`
-
-Lists the top xp users for a server
-
-***
-
-`xp roles`
-
-Lists all level roles and their required xp amount for a server
-
-***
-
 `msgxp enable <on/off>`
 
 If enabled, members will receive 1 xp for every message they send, with a 1 minute cooldown
@@ -78,4 +60,44 @@ Shows whether gaining xp is enabled in a server, if the level roles are being st
 
 `msgxp reset`
 
-Sets the xp for all users to 0 in a server
+Sets the xp for all users to 0 in a server`xp [(user)]`
+
+Shows an user's xp progress to the next level role and their current level role
+
+***
+
+`voicexp enable (cooldown minutes)`
+
+Enables xp earning in voice channels with a defined cooldown
+
+The cooldown is the in voice time it would take for a member to be awarded 1 xp
+
+***
+
+`voicexp disable`
+
+Disables xp earning in voice channels
+
+***
+
+`voicexp ignore <add/remove> (channel)
+
+Members will not be able to earn xp by time in voice channels when connected to one of the voice channels selected by this command
+
+***
+
+`voicexp view`
+
+Shows details about the current xp earning in voice channels system
+
+***
+
+`xp rank`
+
+Lists the top xp users for a server
+
+***
+
+`xp roles`
+
+Lists all level roles and their required xp amount for a server
