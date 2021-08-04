@@ -19,13 +19,13 @@ In the future there will be other loggable actions
 ***
 
 
-`actionlogs remove delmsg`
+`actionlogs remove <delmsg/prune>`
 
-Disables logs for deleted messages
+Disables logs for an specified action
 
 ***
 
-`actionlogs ignore channel <add/remove> (channel) <delmsg/all>`
+`actionlogs ignore channel <add/remove> (channel) <delmsg/prune/all>`
 
 Tells the bot not to log any or specific actions coming from a channel
 
@@ -37,7 +37,7 @@ Lists all actions that can not be logged from a channel
 
 ***
 
-`actionlogs ignore role <add/remove> (role) <delmsg/all>`
+`actionlogs ignore role <add/remove> (role) <delmsg/prune/all>`
 
 The same as `channel` but for roles
 
