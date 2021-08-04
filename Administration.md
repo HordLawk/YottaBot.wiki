@@ -8,9 +8,16 @@ Sets the default channel for logging actions
 
 Activates server logs for deleted messages in the default logging channel or another specified one
 
+***
+
+`actionlogs set prune <(channel)/default>`
+
+Activates server logs for pruned (bulk deleted) messages in the default logging channel or another specified one
+
 In the future there will be other loggable actions
 
 ***
+
 
 `actionlogs remove delmsg`
 
