@@ -77,7 +77,7 @@ As an alternative, enabling this option will make the bot attach the deleted mes
 
 `configs mod logs (channel) <warn/mute/kick/ban> [(other types)]`
 
-Sets the channel to log whenever moderation actions are taken through this bot
+Sets the channel to log whenever moderation actions are taken in a server
 
 Note that the `[(other types)]` argument means this command supports assigning a log channel to multiple mod actions at the same time
 
