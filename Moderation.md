@@ -30,7 +30,7 @@ Bans many users at the same time
 
 `mute (member) (duration) [(reason)]`
 
-Gives the mute role to a member for a limited time
+Time Outs a member for a limited time
 
 The correct duration format is `(days)d(hours)h(minutes)m`
 
