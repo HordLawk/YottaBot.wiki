@@ -89,7 +89,7 @@ Sets the number of days of messages to delete when banning through this bot
 
 ***
 
-`configs massbanprotection on [(amount of bans in 10 seconds)]`
+`configs massbanprotection on [(max bans per user per 10 seconds)]`
 
 Turns on mass ban protection
 
