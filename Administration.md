@@ -71,7 +71,7 @@ Sets a new customized prefix for all commands
 
 If disabled, the action logs of deleted messages with attachments will contain a hyperlink to the deleted attachments URL, the problem with this state is that some time after a message is deleted, Discord completely removes its attachments from their database, making it inaccessible despite knowing the URL
 
-As an alternative, enabling this option will make the bot attach the deleted message's attachments to the log message, which in turn stops the attachments from becoming inaccessible in the logs, however, since this could potentially cause deleted NSFW attachments to appear directly in the log channel, it is required to set it as an NSFW channel in order to enable this setting
+As an alternative, enabling this option will make the bot attach the deleted message's attachments to the log message, which in turn stops the attachments from becoming inaccessible in the logs
 
 ***
 
