@@ -89,15 +89,21 @@ Sets the number of days of messages to delete when banning through this bot
 
 ***
 
-`configs mod mute role (role)`
+`configs massbanprotection on [(amount of bans in 10 seconds)]`
 
-Sets the role to be given to muted users
+Turns on mass ban protection
+
+This will make YottaBot remove any roles with permission to ban members from a member if they ban more users than specified in the command in a span of 10 seconds
+
+Defaults to 15
+
+This won't work if any of the target member's roles with permission to ban members are higher than YottaBot's highest role
 
 ***
 
-`configs mod mute autosetup <on/off>`
+`configs massbanprotection off`
 
-If enabled, the bot will automatically create the mute role if no mute role is previously set and will set channel permission overwrites to forbid members with this role from sending messages
+Turns off mass ban protection
 
 ***
 
