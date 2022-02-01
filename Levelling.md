@@ -52,6 +52,12 @@ Recommends you how much xp to set for each levelrole given a desired amount of r
 
 ***
 
+`msgxp multiplier (role) (value)`
+
+Sets an xp multiplier for a role
+
+***
+
 `msgxp view`
 
 Shows whether gaining xp is enabled in a server, if the level roles are being stacked, where the role achievements are being notified, all current level roles and their required xp amount, and all ignored roles and channels
