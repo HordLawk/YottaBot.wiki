@@ -14,18 +14,24 @@ Activates server logs for deleted messages in the default logging channel or ano
 
 Activates server logs for pruned (bulk deleted) messages in the default logging channel or another specified one
 
+***
+
+`actionlogs set editmsg <(channel)/default>`
+
+Activates server logs for edited messages in the default logging channel or another specified one
+
 In the future there will be other loggable actions
 
 ***
 
 
-`actionlogs remove <delmsg/prune>`
+`actionlogs remove <delmsg/prune/editmsg>`
 
 Disables logs for an specified action
 
 ***
 
-`actionlogs ignore channel <add/remove> (channel) <delmsg/prune/all>`
+`actionlogs ignore channel <add/remove> (channel) <delmsg/prune/editmsg/all>`
 
 Tells the bot not to log any or specific actions coming from a channel
 
@@ -37,7 +43,7 @@ Lists all actions that can not be logged from a channel
 
 ***
 
-`actionlogs ignore role <add/remove> (role) <delmsg/prune/all>`
+`actionlogs ignore role <add/remove> (role) <delmsg/prune/editmsg/all>`
 
 The same as `channel` but for roles
 
