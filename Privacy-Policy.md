@@ -26,8 +26,8 @@ YottaBot may keep temporary record of:
     * Voice connection data;
     * Banner;
     * Discriminator;
-    * Badges.
-    * Roles in servers;
+    * Badges;
+    * Roles in servers.
 * Message data:
     * Activity your message is an invite to;
     * Attachments;
