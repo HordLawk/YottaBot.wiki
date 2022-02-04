@@ -113,6 +113,16 @@ Turns off mass ban protection
 
 ***
 
+`configs globalbans <on/off>`
+
+If enable will automatically ban users which have been banned in 3 or more servers with more than 1000 members
+
+This ban will only happen when a globally banned user joins a server, and not if they are already a member in it
+
+YottaBot will only automatically ban an user 1 time per guild so if you want to keep a globally banned user in your server you just need to unban them and YottaBot won't try to ban them again
+
+***
+
 `disable (channel) <on/off> <(list of commands)/all>`
 
 Disabled all or some commands from being used in a specified channel
