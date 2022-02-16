@@ -12,4 +12,4 @@ Follow these steps to claim premium features for your favourite servers:
 4. [Invite YottaBot](https://yottabot.dev) to the server if it is not added yet
 5. Use the command `/premium activate`
 6. Press the button "Use Patreon reward"
-7. Optionally press the button "Renew monthly" if you want the premium status to be automatically renewed when it expires
+7. Optionally press the button "Renew monthly" for premium status to be automatically renewed when it expires
