@@ -16,6 +16,16 @@ You can filter this by choosing up to how much time ago you want cases to be lis
 
 ***
 
+`/check (user) <all/warn/mute/kick/ban> [(time filter unit)] [(time filter value)] <true/false>`
+
+The last parameter refers to whether the selected user should be the executor of the desired cases
+
+Lists cases of all or a specific type where a specified user was targeted
+
+You can filter this by choosing up to how much time ago you want cases to be listed, the format is `(days)d(hours)h(minutes)m(seconds)s`
+
+***
+
 `kick (user) [(reason)]`
 
 Kicks a member from a server
