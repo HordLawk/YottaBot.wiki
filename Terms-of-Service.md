@@ -1,0 +1,7 @@
+# YottaBot Usage Guidelines
+- **Follow Discord's rules.** YottaBot is first and foremost a Discord bot, so start by complying with the platform's [guidelines](https://discord.com/guidelines) and [terms of service](https://discord.com/terms).
+- **Do not share misinformation.** Damaging YottaBot's reputation by tricking other people is never cool, if you are unsure about something related to it, our team will be more than happy to help you in [the support server](https://discord.gg/eNcsvsy).
+- **Do not spam commands.** This can strain YottaBot's systems and potentially make it slower for you and everyone else.
+- **Do not exploit bugs for your own advantage.** If you find something that looks wrong or out of place, please report it in the correct section of [the support server](https://discord.gg/eNcsvsy), depending on the severity of the issue you might be rewarded for this!
+- **Do not selfhost YottaBot's code in a public bot account.** Any unofficial instances of YottaBot's code ran by third parties, including you, must be made private and as such, must not be listed on any sort of public bot listing.
+- **Do not try to evade a global blacklist.** Including creating a new account to continue using YottaBot or by any other method, if you think your blacklisting was a mistake, we can try to talk it out in [the support server](https://discord.gg/eNcsvsy).
