@@ -6,3 +6,4 @@
 * ### [Miscellaneous](https://github.com/HordLawk/YottaBot/wiki/Miscellaneous)
 * ### [Premium](https://github.com/HordLawk/YottaBot/wiki/Premium)
 * ### [Privacy Policy](https://github.com/HordLawk/YottaBot/wiki/Privacy-Policy)
+* ### [Terms of Service](https://github.com/HordLawk/YottaBot/wiki/Terms-of-Service)
