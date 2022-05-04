@@ -9,7 +9,9 @@ Some of this information may be actively stored in YottaBot's database or it may
 * **Information provided by you:** YottaBot might store information you purposely provided it in text commands or other types of interactions, such as application commands, buttons, select menus, and reactions in YottaBot's messages.
 * **Other information**
     * **Unpersonal information:** YottaBot may also passively store user IDs provided by the Discord API.
-    * **Information created by you:** If given permission to view audit logs, YottaBot will store some audit log entries' reasons.
+    * **Information created by you:**
+        * If given permission to view audit logs, YottaBot will store some audit log entries' reasons;
+        * If the edited messages storage options is enable in a server YottaBot will store previous versions of messages you edit in that server.
 
 ## Cached information
 YottaBot may keep temporary record of:
