@@ -1,8 +1,9 @@
 ## Current premium features
-* Unlimited role menu messages
-* Unlimited xp roles
-* Half the cooldown for all commands
 * Xp earning in voice channels
+* Unlimited xp roles
+* Can see lists of previous versions of edited messages
+* Half the cooldown for all commands
+* Unlimited role menu messages
 
 ## Get premium
 Follow these steps to claim premium features for your favourite servers:
