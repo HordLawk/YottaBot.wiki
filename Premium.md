@@ -1,6 +1,8 @@
 ## Current premium features
 * Xp earning in voice channels
 * Unlimited xp roles
+* Over 3x larger limit for users in `massban`
+* 5x larger limit for banned usernames
 * Can see lists of previous versions of edited messages
 * Half the cooldown for all commands
 * Unlimited role menu messages
