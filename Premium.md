@@ -3,6 +3,7 @@
 * Unlimited xp roles
 * Over 3x larger limit for users in `massban`
 * 5x larger limit for banned usernames
+* 10x larger limit for automatically unarchived threads
 * Can see lists of previous versions of edited messages
 * Half the cooldown for all commands
 * Unlimited role menu messages
