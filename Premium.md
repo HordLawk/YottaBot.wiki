@@ -1,9 +1,11 @@
 ## Current premium features
 * Xp earning in voice channels
+* Invite tracking system
 * Unlimited xp roles
 * Over 3x larger limit for users in `massban`
 * 5x larger limit for banned usernames
 * 10x larger limit for automatically unarchived threads
+* 10x larger limit for roles unaffected by the `lock` command
 * Can see lists of previous versions of edited messages
 * Half the cooldown for all commands
 * Unlimited role menu messages
